@@ -1,0 +1,14 @@
+pyproject.toml
+app/__init__.py
+app/main.py
+app/core/errors.py
+app/core/security.py
+app/core/settings.py
+app/db/redis.py
+app/db/session.py
+app/models/base.py
+hr_agent_backend.egg-info/PKG-INFO
+hr_agent_backend.egg-info/SOURCES.txt
+hr_agent_backend.egg-info/dependency_links.txt
+hr_agent_backend.egg-info/requires.txt
+hr_agent_backend.egg-info/top_level.txt
